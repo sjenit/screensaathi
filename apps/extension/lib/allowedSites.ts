@@ -1,7 +1,8 @@
 // "Works on these sites": the call reads and acts only on tabs whose origin is in this list.
 import type { PageMap } from './protocol';
 
-export const DEFAULT_ALLOWED_SITES: readonly string[] = ['http://localhost:8090'];
+export const DEFAULT_ALLOWED_SITES: readonly string[] = (import.meta.env.WXT_ALLOWED_SITES || 'http://localhost:8090')
+  .split(',').map((s: string) => s.trim()).filter(Boolean);
 
 export const OFF_SITE_ERROR = 'ScreenSaathi is not allowed on this site';
 

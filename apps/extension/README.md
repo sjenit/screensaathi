@@ -33,6 +33,10 @@ Switching tabs during a call also declines any pending page action (its element 
 
 Dev mode with hot reload: `pnpm dev` (opens a separate Chrome profile).
 
+Release build for a deployed agent: set the defaults at build time, e.g.
+`WXT_AGENT_URL=wss://<agent-host> WXT_ALLOWED_SITES=https://<your-erpnext> pnpm zip`. Users still paste the
+access key in settings.
+
 ## Checks
 
 ```bash

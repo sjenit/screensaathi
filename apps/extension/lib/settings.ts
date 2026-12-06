@@ -2,7 +2,8 @@
 import { storage } from '#imports';
 import { DEFAULT_ALLOWED_SITES, normalizeSites } from './allowedSites';
 
-export const DEFAULT_AGENT_URL = 'ws://localhost:8080';
+// Build-time defaults (WXT_AGENT_URL, WXT_ALLOWED_SITES) let a release build point at a deployed agent.
+export const DEFAULT_AGENT_URL: string = import.meta.env.WXT_AGENT_URL || 'ws://localhost:8080';
 export const DEFAULT_PRODUCT = 'ERPNext';
 
 export const agentUrlSetting = storage.defineItem<string>('local:agentUrl', { fallback: DEFAULT_AGENT_URL });
