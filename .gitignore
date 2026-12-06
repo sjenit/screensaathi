@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+__pycache__/
+.output/
+.wxt/
+data/
+*.db
+.env
+.env.*

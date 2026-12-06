@@ -1,0 +1,113 @@
+{
+  "url": "http://localhost:8090/desk/selling/customer/Sharma%20Electricals",
+  "title": "Sharma Electricals - Sharma Electricals",
+  "headings": [],
+  "elements": [
+    {
+      "id": "ss-1",
+      "role": "link",
+      "label": "Home",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/selling"
+    },
+    {
+      "id": "ss-2",
+      "role": "link",
+      "label": "Dashboard",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/selling/dashboard-view/Selling"
+    },
+    {
+      "id": "ss-3",
+      "role": "link",
+      "label": "Customer",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/selling/customer"
+    },
+    {
+      "id": "ss-4",
+      "role": "link",
+      "label": "Quotation",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/selling/quotation"
+    },
+    {
+      "id": "ss-5",
+      "role": "link",
+      "label": "Sales Order",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/selling/sales-order"
+    },
+    {
+      "id": "ss-6",
+      "role": "link",
+      "label": "Sales Invoice",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/selling/sales-invoice"
+    },
+    {
+      "id": "ss-7",
+      "role": "tab",
+      "label": "Details",
+      "tag": "button",
+      "inViewport": true
+    },
+    {
+      "id": "ss-8",
+      "role": "tab",
+      "label": "Tax",
+      "tag": "button",
+      "inViewport": true
+    },
+    {
+      "id": "ss-9",
+      "role": "textbox",
+      "label": "Tax ID",
+      "tag": "input",
+      "inViewport": true,
+      "type": "text",
+      "value": "08ABCPS9123L1Z8"
+    },
+    {
+      "id": "ss-10",
+      "role": "combobox",
+      "label": "Tax Category",
+      "tag": "input",
+      "inViewport": true,
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "ss-11",
+      "role": "combobox",
+      "label": "Tax Withholding Group",
+      "tag": "input",
+      "inViewport": true,
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "ss-12",
+      "role": "combobox",
+      "label": "Tax Withholding Category",
+      "tag": "input",
+      "inViewport": true,
+      "type": "text",
+      "value": ""
+    },
+    {
+      "id": "ss-13",
+      "role": "button",
+      "label": "Save",
+      "tag": "button",
+      "inViewport": true
+    }
+  ],
+  "capturedAt": 1764900000000
+}

@@ -1,0 +1,70 @@
+{
+  "url": "http://localhost:8090/desk/accounts/sales-invoice/ACC-SINV-2026-00003",
+  "title": "Sharma Electricals - ACC-SINV-2026-00003",
+  "headings": [],
+  "elements": [
+    {
+      "id": "ss-1",
+      "role": "link",
+      "label": "Home",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/accounts/accounting"
+    },
+    {
+      "id": "ss-2",
+      "role": "link",
+      "label": "Dashboard",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/accounts/dashboard-view/Accounts"
+    },
+    {
+      "id": "ss-3",
+      "role": "link",
+      "label": "Chart of Accounts",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/accounts/account"
+    },
+    {
+      "id": "ss-4",
+      "role": "link",
+      "label": "Sales Invoice",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/accounts/sales-invoice"
+    },
+    {
+      "id": "ss-5",
+      "role": "link",
+      "label": "Purchase Invoice",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/accounts/purchase-invoice"
+    },
+    {
+      "id": "ss-6",
+      "role": "link",
+      "label": "Payment Entry",
+      "tag": "a",
+      "inViewport": true,
+      "href": "/desk/accounts/payment-entry"
+    },
+    {
+      "id": "ss-7",
+      "role": "button",
+      "label": "View",
+      "tag": "button",
+      "inViewport": true
+    },
+    {
+      "id": "ss-8",
+      "role": "button",
+      "label": "Create",
+      "tag": "button",
+      "inViewport": true
+    }
+  ],
+  "capturedAt": 1764900000000
+}
